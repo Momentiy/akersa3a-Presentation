@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>اخر ساعه | وكالة تسويق وإنتاج لمطاعم مصر</title>
-    <!-- Font Awesome 6 (free) -->
+    <title>Orycom Agency | الشرك التسويقي لمطعم "آخر ساعه"</title>
+    <!-- Font Awesome 6 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <!-- Google Fonts: Arabic + modern -->
+    <!-- Arabic Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
-    <!-- AOS Library for scroll animations -->
+    <!-- AOS Library -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <style>
         * {
@@ -19,440 +19,363 @@
 
         body {
             font-family: 'Almarai', sans-serif;
-            background-color: #0a0a0a;
-            color: #f5f5f5;
+            background-color: #080808;
+            color: #f5f3ef;
             overflow-x: hidden;
             scroll-behavior: smooth;
         }
 
-        /* Custom scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #1a1a1a;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #f39c12;
-            border-radius: 10px;
-        }
-
-        /* Glassmorphism + modern UI */
+        /* Custom Gold + Dark Premium Theme */
         .glass-card {
-            background: rgba(20, 20, 20, 0.65);
+            background: rgba(18, 18, 20, 0.75);
             backdrop-filter: blur(12px);
             border-radius: 32px;
-            border: 1px solid rgba(255, 160, 30, 0.3);
-            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            transition: all 0.2s ease;
         }
 
         .btn-gold {
-            background: linear-gradient(135deg, #f39c12, #e67e22);
+            background: linear-gradient(135deg, #D4AF37, #B8860B);
             border: none;
-            padding: 14px 32px;
+            padding: 14px 36px;
             font-weight: 800;
             font-size: 1.2rem;
             border-radius: 60px;
             color: #0a0a0a;
-            transition: all 0.3s ease;
             font-family: 'Almarai', sans-serif;
             cursor: pointer;
-            box-shadow: 0 8px 20px rgba(243,156,18,0.3);
+            box-shadow: 0 10px 22px rgba(212, 175, 55, 0.3);
+            transition: 0.25s;
         }
 
         .btn-gold:hover {
-            transform: scale(1.03);
-            background: linear-gradient(135deg, #e67e22, #f39c12);
-            box-shadow: 0 10px 28px rgba(243,156,18,0.5);
-        }
-
-        .btn-outline-light {
-            background: transparent;
-            border: 2px solid #f39c12;
-            padding: 12px 28px;
-            border-radius: 60px;
-            color: #f39c12;
-            font-weight: 700;
-            transition: 0.3s;
-        }
-
-        .btn-outline-light:hover {
-            background: #f39c12;
-            color: #0a0a0a;
+            transform: scale(1.02);
+            background: linear-gradient(135deg, #E5C158, #D4AF37);
+            box-shadow: 0 15px 30px rgba(212, 175, 55, 0.5);
         }
 
         section {
-            padding: 80px 5%;
-            position: relative;
+            padding: 90px 6%;
         }
 
         .section-title {
-            font-size: 2.8rem;
+            font-size: 2.6rem;
             font-weight: 800;
-            margin-bottom: 1rem;
-            background: linear-gradient(135deg, #fff, #f39c12);
+            background: linear-gradient(125deg, #FFFFFF, #D4AF37);
             -webkit-background-clip: text;
             background-clip: text;
             color: transparent;
             display: inline-block;
+            margin-bottom: 20px;
         }
 
         .badge-gold {
-            background: rgba(243,156,18,0.2);
-            color: #f39c12;
-            padding: 6px 14px;
+            background: rgba(212, 175, 55, 0.15);
+            color: #D4AF37;
+            padding: 6px 18px;
             border-radius: 40px;
             font-size: 0.9rem;
             font-weight: 700;
             display: inline-block;
-            margin-bottom: 15px;
+            margin-bottom: 20px;
             backdrop-filter: blur(4px);
         }
 
-        /* Hero cinematic */
-        .hero {
+        /* Hero cinematic for "اخر ساعه" restaurant */
+        .hero-restaurant {
             min-height: 100vh;
-            background: linear-gradient(107deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.6) 100%), url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=1974&auto=format') center/cover fixed;
+            background: linear-gradient(115deg, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.6) 100%), url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=1974&auto=format') center/cover fixed;
             display: flex;
             align-items: center;
             position: relative;
         }
 
-        .hero-content {
-            max-width: 800px;
+        /* stats */
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #D4AF37;
+            line-height: 1;
         }
 
-        /* Marquee brands */
+        /* weekly plan cards */
+        .plan-card {
+            background: rgba(0,0,0,0.7);
+            backdrop-filter: blur(10px);
+            border-radius: 28px;
+            padding: 26px;
+            border-right: 4px solid #D4AF37;
+        }
+
+        /* Brand marquee */
         .brand-marquee {
-            background: rgba(0,0,0,0.6);
+            background: rgba(0,0,0,0.7);
             backdrop-filter: blur(8px);
             padding: 18px 0;
-            border-top: 1px solid rgba(243,156,18,0.4);
-            border-bottom: 1px solid rgba(243,156,18,0.4);
+            border-top: 1px solid rgba(212,175,55,0.4);
+            border-bottom: 1px solid rgba(212,175,55,0.4);
+            overflow: hidden;
         }
-
         .brand-track {
             display: flex;
-            gap: 50px;
-            animation: scrollBrands 25s linear infinite;
+            gap: 55px;
+            animation: scrollBrands 30s linear infinite;
             width: max-content;
         }
-
         .brand-track span {
             font-size: 1.2rem;
             font-weight: 700;
-            color: #fff;
-            letter-spacing: 1px;
             white-space: nowrap;
+            color: #f5f3ef;
         }
-
         .brand-track i {
-            color: #f39c12;
+            color: #D4AF37;
             margin-left: 8px;
         }
-
         @keyframes scrollBrands {
             0% { transform: translateX(0);}
             100% { transform: translateX(-50%);}
         }
 
-        /* Sample weekly plan cards */
-        .plan-card {
-            background: rgba(0,0,0,0.7);
-            backdrop-filter: blur(10px);
+        /* Before/After split */
+        .transform-card {
+            background: #101010dd;
             border-radius: 28px;
-            padding: 24px;
-            border-right: 4px solid #f39c12;
-            transition: all 0.2s ease;
-        }
-
-        .plan-card i {
-            font-size: 2.2rem;
-            color: #f39c12;
-            margin-bottom: 12px;
-        }
-
-        .stat-number {
-            font-size: 3rem;
-            font-weight: 800;
-            color: #f39c12;
-        }
-
-        .testimonial-card {
-            background: rgba(30,30,30,0.7);
-            backdrop-filter: blur(8px);
-            border-radius: 24px;
-            padding: 28px;
+            padding: 30px;
+            backdrop-filter: blur(4px);
         }
 
         footer {
-            background: #030303;
+            background: #020202;
             padding: 40px 5%;
             text-align: center;
-            border-top: 1px solid #f39c1250;
+            border-top: 1px solid #D4AF3750;
         }
 
         @media (max-width: 768px) {
-            .section-title { font-size: 2rem; }
-            .hero h1 { font-size: 2.2rem;}
-            .btn-gold { padding: 12px 24px; font-size: 1rem;}
-            section { padding: 60px 5%;}
-        }
-
-        /* insta ui mock elements */
-        .insta-mock {
-            background: #121212;
-            border-radius: 35px;
-            padding: 12px;
-            max-width: 280px;
-            margin: 0 auto;
-            box-shadow: 0 20px 30px -10px black;
-        }
-
-        .cursor-pointer {
-            cursor: pointer;
+            .section-title { font-size: 1.9rem; }
+            .hero-restaurant h1 { font-size: 2rem; }
+            section { padding: 60px 5%; }
         }
     </style>
 </head>
 <body>
 
-    <!-- hero section -->
-    <div class="hero" id="home">
-        <div class="container" style="width:90%; max-width:1300px; margin:0 auto;">
-            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
-                <div class="badge-gold"><i class="fas fa-chart-line"></i> تحول رقمي حقيقي</div>
-                <h1 style="font-size: 3.2rem; font-weight: 800; line-height: 1.3;">مطعمك خسران فلوس بسبب ضعف التسويق؟ <br><span style="color:#f39c12;">اخر ساعه</span> تحولك لعلامة تجارية تتصدر الترند</h1>
-                <p style="font-size: 1.3rem; margin: 25px 0; opacity: 0.9;">من 0 تفاعل إلى +40% طلبات في أقل من شهرين. ثقة أكثر من 100 مطعم في مصر.</p>
-                <button class="btn-gold" onclick="document.getElementById('contact-consult').scrollIntoView({behavior:'smooth'})">ابدأ التعاون الآن <i class="fas fa-arrow-left"></i></button>
+    <!-- HERO SECTION targeting "آخر ساعه" restaurant pain points -->
+    <div class="hero-restaurant" id="home">
+        <div class="container" style="width: 90%; max-width: 1300px; margin: 0 auto;">
+            <div data-aos="fade-up" data-aos-duration="1000">
+                <div class="badge-gold"><i class="fas fa-chart-line"></i> مخصص لمطعم #اخر_ساعه</div>
+                <h1 style="font-size: 3.3rem; font-weight: 800; line-height: 1.3;">مطعمك "آخر ساعه" <br> بيخسر أرباحه بسبب ضعف التسويق؟</h1>
+                <p style="font-size: 1.3rem; margin: 25px 0 20px; opacity: 0.9;">مع Orycom Agency هنحول مطعمك من مكان عادي لترند بيحجز فيه العملاء قبل ما الأكل يسخن! زيادة مبيعات فعلية + حضور رقمي قوي.</p>
+                <button class="btn-gold" onclick="document.getElementById('free-consult').scrollIntoView({behavior:'smooth'})">ابدأ التعاون الآن <i class="fas fa-arrow-left"></i></button>
+                <div style="margin-top: 30px;"><i class="fas fa-star-of-life" style="color:#D4AF37;"></i> أكثر من 100 مطعم وعلامة نجحت مع أوريكوم</div>
             </div>
         </div>
     </div>
 
-    <!-- credibility marquee -->
+    <!-- Orycom Agency credibility + Social proof (real brands) -->
     <div class="brand-marquee">
         <div class="brand-track">
-            <span><i class="fas fa-utensils"></i> مطعم مؤمن</span>
-            <span><i class="fas fa-utensils"></i> كشري مصر</span>
-            <span><i class="fas fa-utensils"></i> الحاتي</span>
-            <span><i class="fas fa-utensils"></i> طواحين الهوى</span>
-            <span><i class="fas fa-utensils"></i> بيتزا فايف</span>
-            <span><i class="fas fa-utensils"></i> Yione Foods</span>
-            <span><i class="fas fa-utensils"></i> الأندلس الصيني</span>
-            <!-- repeat -->
-            <span><i class="fas fa-utensils"></i> مطعم مؤمن</span>
-            <span><i class="fas fa-utensils"></i> كشري مصر</span>
-            <span><i class="fas fa-utensils"></i> الحاتي</span>
-            <span><i class="fas fa-utensils"></i> طواحين الهوى</span>
-            <span><i class="fas fa-utensils"></i> بيتزا فايف</span>
-            <span><i class="fas fa-utensils"></i> Yione Foods</span>
-            <span><i class="fas fa-utensils"></i> الأندلس الصيني</span>
+            <span><i class="fas fa-utensils"></i> Mo’men | <i class="fas fa-utensils"></i> Koshary Masr | <i class="fas fa-utensils"></i> El Haty | <i class="fas fa-utensils"></i> Taweaheen El Hawa</span>
+            <span><i class="fas fa-utensils"></i> Pizza Five | <i class="fas fa-utensils"></i> Yione Foods | <i class="fas fa-utensils"></i> AlAndalos AlSiny</span>
+            <!-- duplicate for seamless -->
+            <span><i class="fas fa-utensils"></i> Mo’men | <i class="fas fa-utensils"></i> Koshary Masr | <i class="fas fa-utensils"></i> El Haty | <i class="fas fa-utensils"></i> Taweaheen El Hawa</span>
+            <span><i class="fas fa-utensils"></i> Pizza Five | <i class="fas fa-utensils"></i> Yione Foods | <i class="fas fa-utensils"></i> AlAndalos AlSiny</span>
         </div>
     </div>
 
-    <!-- about agency -->
-    <section style="background: #0e0e0e;" id="about">
+    <!-- ABOUT ORYCOM AGENCY -->
+    <section id="agency">
         <div class="container" style="max-width:1300px; margin:auto;">
-            <div class="badge-gold"><i class="fas fa-trophy"></i> من نحن</div>
-            <div class="section-title" data-aos="fade-up">وكالة تسويق + إنتاج media</div>
-            <div class="flex-wrap" style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: center;">
-                <div style="flex:1; min-width:250px;" data-aos="fade-left">
-                    <p style="font-size:1.2rem; line-height:1.6;">نحن "آخر ساعه" – شريكك الاستراتيجي في صناعة المحتوى الفيروسي وإدارة حسابات التواصل. أكثر من 100 مطعم في مصر وثقوا في رحلتهم للتحول الرقمي. خبراء في السوق المصري، نعرف ماذا يأكل العميل وماذا يشاهد.</p>
-                    <div style="margin-top: 30px; display: flex; gap: 20px; flex-wrap: wrap;">
-                        <div><strong style="color:#f39c12;">+100</strong><br>مطعم عميل</div>
-                        <div><strong style="color:#f39c12;">+350%</strong><br>متوسط نمو في التفاعل</div>
-                        <div><strong style="color:#f39c12;">24/7</strong><br>دعم احترافي</div>
+            <div class="badge-gold"><i class="fas fa-crown"></i> Orycom Agency</div>
+            <div class="section-title" data-aos="fade-up">شريكك في الإنتاج التسويقي والتحول الرقمي</div>
+            <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center;">
+                <div style="flex: 1.4;" data-aos="fade-left">
+                    <p style="font-size:1.2rem; line-height:1.7;">وكالة أوريكوم متخصصة في تسويق المطاعم وإنتاج محتوى فيروسي. عملنا مع أكثر من 100 علامة تجارية ناجحة في مصر، ونعرف أسرار السوق المحلي. نصنع لك هوية رقمية تجعل "آخر ساعه" أول اختيار قبل أي منافس.</p>
+                    <div style="margin-top: 35px; display: flex; gap: 30px; flex-wrap: wrap;">
+                        <div><strong style="color:#D4AF37; font-size:1.8rem;">100+</strong><br>مطعم عميل</div>
+                        <div><strong style="color:#D4AF37; font-size:1.8rem;">+340%</strong><br>متوسط نمو طلبات</div>
+                        <div><strong style="color:#D4AF37; font-size:1.8rem;">24/7</strong><br>دعم إبداعي</div>
                     </div>
                 </div>
-                <div style="flex:1; text-align:center;" data-aos="fade-right">
-                    <div class="glass-card" style="padding: 24px;">
-                        <i class="fas fa-video" style="font-size: 3rem; color:#f39c12;"></i>
-                        <p>فريق إخراج ومونتاج | مصورين محترفين | استراتيجيين محتوى</p>
-                    </div>
+                <div style="flex: 1;" class="glass-card" style="padding: 28px;" data-aos="fade-right">
+                    <i class="fas fa-film" style="font-size: 3rem; color:#D4AF37;"></i>
+                    <h3 style="margin-top: 15px;">إنتاج فيديو + إدارة سوشيال ميديا</h3>
+                    <p>فريق مصورين، مخرجين، استراتيجيين معتمدين.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- PROBLEM SECTION (PAIN) -->
-    <section style="background: #080808;">
+    <!-- PROBLEM SECTION: tailored for "اخر ساعه" restaurant -->
+    <section style="background: #0c0b0a;">
         <div class="container" style="max-width:1300px; margin:auto;">
-            <div class="badge-gold"><i class="fas fa-exclamation-triangle"></i> ألم يومي</div>
-            <div class="section-title" data-aos="fade-up">توقف عن خسارة العملاء</div>
-            <div class="grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap:30px; margin-top:30px;">
-                <div class="glass-card" style="padding:28px; text-align:center;" data-aos="zoom-in"><i class="fas fa-instagram" style="font-size:3rem; color:#f39c12;"></i><h3 style="margin:15px 0">حضور ضعيف</h3><p>حسابات بدون محتوى = انطباع سيئ وجوعان رقميًا</p></div>
-                <div class="glass-card" style="padding:28px; text-align:center;" data-aos="zoom-in" data-aos-delay="100"><i class="fas fa-chart-line" style="font-size:3rem; color:#f39c12;"></i><h3>لا تفاعل</h3><p>منشورات ميتة والمنافسين ياخدون زباينك</p></div>
-                <div class="glass-card" style="padding:28px; text-align:center;" data-aos="zoom-in" data-aos-delay="200"><i class="fas fa-calendar-times" style="font-size:3rem; color:#f39c12;"></i><h3>نشر عشوائي</h3><p>بدون خطة استراتيجية، الزبون ينساك</p></div>
-                <div class="glass-card" style="padding:28px; text-align:center;" data-aos="zoom-in" data-aos-delay="300"><i class="fas fa-frown" style="font-size:3rem; color:#f39c12;"></i><h3>سمعة تقليدية</h3><p>مطعم ممتاز لكن محدش عارفه!</p></div>
+            <div class="badge-gold"><i class="fas fa-exclamation-circle"></i> التحديات اللي بتوقف أرباحك</div>
+            <div class="section-title" data-aos="fade-up">ليه "آخر ساعه" لسة مش واصل لأقصى إيراد؟</div>
+            <div class="grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap: 30px; margin-top: 40px;">
+                <div class="glass-card" style="padding: 30px; text-align: center;" data-aos="zoom-in"><i class="fas fa-instagram fa-2x" style="color:#D4AF37;"></i><h3>حضور ضعيف أونلاين</h3><p>محتوى متقطع يخلي العملاء ينسونك ويختاروا المنافس.</p></div>
+                <div class="glass-card" style="padding: 30px; text-align: center;" data-aos="zoom-in" data-aos-delay="80"><i class="fas fa-chart-line fa-2x" style="color:#D4AF37;"></i><h3>تفاعل شبه معدوم</h3><p>الريلزات ما بتوصلش، والطلبات واقفة عند نفس الأرقام.</p></div>
+                <div class="glass-card" style="padding: 30px; text-align: center;" data-aos="zoom-in" data-aos-delay="160"><i class="fas fa-calendar-week fa-2x" style="color:#D4AF37;"></i><h3>لا خطة محتوى</h3><p>نشر عشوائي يعني ضياع فرص ذهبية للترندات.</p></div>
+                <div class="glass-card" style="padding: 30px; text-align: center;" data-aos="zoom-in" data-aos-delay="240"><i class="fas fa-users-slash fa-2x" style="color:#D4AF37;"></i><h3>زبائن بتتهرب للمنافس</h3><p>وأنت مش موجود في سوشيال ميديا، غيرك بيكسب.</p></div>
+            </div>
+            <p style="text-align: center; font-size:1.2rem; margin-top: 40px; font-weight: bold;">كل يوم بتتأخر، بتنافس ع الفلوس اللي بتطير للمنافسين.</p>
+        </div>
+    </section>
+
+    <!-- OUR SOLUTION : Orycom agency power -->
+    <section>
+        <div class="container" style="max-width:1300px; margin:auto;">
+            <div class="badge-gold"><i class="fas fa-lightbulb"></i> الحل من Orycom</div>
+            <div class="section-title" data-aos="fade-up">نموذج عمل يضمن لمطعم #اخر_ساعه قفزات في المبيعات</div>
+            <div class="grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap: 30px;">
+                <div class="glass-card" style="padding: 28px;"><i class="fas fa-video fa-2x" style="color:#D4AF37;"></i><h3>إنتاج Reels فيروسية</h3><p>مقاطع فود بورنوغرافي تجبر العميل يطلب.</p></div>
+                <div class="glass-card" style="padding: 28px;"><i class="fas fa-camera-retro fa-2x" style="color:#D4AF37;"></i><h3>تصوير احترافي ثابت</h3><p>صور شهية للمنيو والأطباق المميزة.</p></div>
+                <div class="glass-card" style="padding: 28px;"><i class="fas fa-chart-simple fa-2x" style="color:#D4AF37;"></i><h3>إدارة كاملة + تتبع أداء</h3><p>تقارير أسبوعية عن الوصول والمبيعات.</p></div>
+                <div class="glass-card" style="padding: 28px;"><i class="fas fa-calendar-alt fa-2x" style="color:#D4AF37;"></i><h3>استراتيجية محتوى موسمية</h3><p>عروض وخطط حسب ترندات رمضان، الأعياد، وأسابيع الذروة.</p></div>
             </div>
         </div>
     </section>
 
-    <!-- OUR SOLUTION -->
-    <section style="background: linear-gradient(145deg, #0a0a0a, #111111);">
+    <!-- CONTENT PLAN DEMO – specific to restaurant (اخر ساعه) -->
+    <section style="background: #0a0908;">
         <div class="container" style="max-width:1300px; margin:auto;">
-            <div class="badge-gold"><i class="fas fa-lightbulb"></i> الحل المبتكر</div>
-            <div class="section-title" data-aos="fade-up">نقدم لك منظومة متكاملة للمحتوى</div>
-            <div class="flex-wrap" style="display: flex; flex-wrap: wrap; gap: 25px; justify-content:center; margin-top:30px;">
-                <div class="glass-card" style="width:220px; padding:24px; text-align:center;" data-aos="flip-left"><i class="fas fa-film fa-2x" style="color:#f39c12;"></i><h4>إنتاج Reels</h4><p>مقاطع فيديو جذابة تخطف العين</p></div>
-                <div class="glass-card" style="width:220px; padding:24px; text-align:center;" data-aos="flip-left" data-aos-delay="50"><i class="fas fa-camera-retro fa-2x" style="color:#f39c12;"></i><h4>تصوير احترافي</h4><p>صور شهية لوجباتك بأسلوب سينمائي</p></div>
-                <div class="glass-card" style="width:220px; padding:24px; text-align:center;" data-aos="flip-left" data-aos-delay="100"><i class="fas fa-palette fa-2x" style="color:#f39c12;"></i><h4>بوستات و海报</h4><p>تصاميم عروض جريئة تنقر عليها</p></div>
-                <div class="glass-card" style="width:220px; padding:24px; text-align:center;" data-aos="flip-left" data-aos-delay="150"><i class="fas fa-chart-simple fa-2x" style="color:#f39c12;"></i><h4>تتبع الأداء</h4><p>تقارير شفافة ونمو مستمر</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTENT PLAN DEMO (IMPORTANT) -->
-    <section style="background:#0c0c0c;">
-        <div class="container" style="max-width:1300px; margin:auto;">
-            <div class="badge-gold"><i class="fas fa-calendar-week"></i> خطة أسبوعية نموذجية</div>
-            <div class="section-title" data-aos="fade-up">كيف نجعل عملاءك يطلبون الطعام بدون توقف</div>
-            <div class="grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:30px; margin-top:40px;">
+            <div class="badge-gold"><i class="fas fa-calendar-week"></i> خطة محتوى أسبوعية – نموذج حي</div>
+            <div class="section-title" data-aos="fade-up">كيف هنحول صفحة "آخر ساعه" لمكنة مبيعات</div>
+            <div class="grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap: 30px;">
                 <div class="plan-card" data-aos="fade-up">
-                    <i class="fas fa-video"></i>
-                    <h3>🔥 3 Reels أسبوعياً</h3>
-                    <p>مقاطع فيديو فيروسية (تحضير الأكل، لقطة شهية، تفاعل مع العملاء) تزيد الوصول والتفاعل، وتدفع الزبون يطلب مباشرة عبر لينك الطلب.</p>
+                    <i class="fas fa-play-circle" style="font-size: 2rem; color:#D4AF37;"></i>
+                    <h3>3 Reels اسبوعياً 🔥</h3>
+                    <p>مقطع لتحضير الأكل بطريقة سريعة، عرض وجبة ب ٤٩ جنيهاً، وتحدي الأكل الأكثر طلب. كل ريلز يخلي العميل يطلب مباشرة عبر رقم الواتساب أو مندوب.</p>
                 </div>
                 <div class="plan-card" data-aos="fade-up" data-aos-delay="100">
-                    <i class="fas fa-image"></i>
-                    <h3>📸 2 Poster عروض</h3>
-                    <p>عروض حصرية وخلفيات احترافية تُظهر قيمة الوجبة، مع كوبون خصم يخلق إلحاحية للطلب.</p>
+                    <i class="fas fa-poster" style="font-size: 2rem; color:#D4AF37;"></i>
+                    <h3>2 Poster عروض حصرية</h3>
+                    <p>تصميم احترافي لعرض "ساعه وساعه" أو خصم ٢٠٪ للطلب أونلاين، مع كود خصم شخصي.</p>
                 </div>
                 <div class="plan-card" data-aos="fade-up" data-aos-delay="200">
-                    <i class="fas fa-story"></i>
-                    <h3>📖 2 حملة ستوري يومية</h3>
-                    <p>استبيانات، عد تنازلي للعرض، فيديوهات سريعة من المطبخ. تزيد التفاعل بنسبة 60% وتحفز على الطلب الفوري.</p>
+                    <i class="fas fa-story" style="font-size: 2rem; color:#D4AF37;"></i>
+                    <h3>حملات ستوري تفاعلية</h3>
+                    <p>استبيان "شنو أفضل أكل عندك"، فيديوهات من المطبخ الحي، عد تنازلي للعرض الخاطف، تزيد الـ DM والطلبات بنسبة ٦٠٪.</p>
                 </div>
             </div>
-            <div class="glass-card" style="margin-top:40px; padding:25px; text-align:center;" data-aos="zoom-in-up">
-                <i class="fas fa-charging-station" style="color:#f39c12; font-size:2rem;"></i>
-                <p style="font-size:1.1rem;"><strong>النتيجة:</strong> وصول يومي لألاف العملاء الجدد + تحويل مباشر للطلبات عبر رقم الهاتف / منصات التوصيل</p>
+            <div class="glass-card" style="margin-top: 45px; padding: 20px; text-align: center;">
+                <i class="fas fa-charging-station"></i> النتيجة: وصول يومي لآلاف العملاء الجدد في القاهرة والإسكندرية + تحويل مباشر على أرقام التوصيل.
             </div>
         </div>
     </section>
 
-    <!-- PROFIT IMPACT -->
-    <section style="background:#050505;">
-        <div class="container" style="max-width:1300px; margin:auto; text-align:center;">
-            <div class="badge-gold"><i class="fas fa-chart-line"></i> العائد على الاستثمار</div>
-            <div class="section-title" data-aos="fade-up">المحتوى الجيد = أرباح حقيقية</div>
-            <div class="flex-wrap" style="display:flex; flex-wrap:wrap; justify-content:center; gap:40px; margin:50px 0;">
-                <div data-aos="flip-up"><span class="stat-number">+40%</span><br>نمو تفاعل</div>
-                <div data-aos="flip-up" data-aos-delay="100"><span class="stat-number">+25%</span><br>زيادة الطلبات</div>
-                <div data-aos="flip-up" data-aos-delay="200"><span class="stat-number">+50%</span><br>ثقة العملاء</div>
+    <!-- PROFIT IMPACT + STATS -->
+    <section>
+        <div class="container" style="max-width:1300px; margin:auto; text-align: center;">
+            <div class="badge-gold"><i class="fas fa-chart-line"></i> أثر حقيقي على أرباحك</div>
+            <div class="section-title" data-aos="fade-up">الاستثمار في Orycom = مضاعفة أرباح "آخر ساعه"</div>
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 60px; margin: 50px 0 30px;">
+                <div data-aos="flip-up"><div class="stat-number">+40%</div><div style="font-size:1.2rem;">نمو تفاعل</div></div>
+                <div data-aos="flip-up" data-aos-delay="100"><div class="stat-number">+25%</div><div style="font-size:1.2rem;">زيادة الطلبات</div></div>
+                <div data-aos="flip-up" data-aos-delay="200"><div class="stat-number">+50%</div><div style="font-size:1.2rem;">ولاء وثقة العملاء</div></div>
             </div>
-            <p style="font-size:1.2rem;">كل جنيه تستثمره في المحتوى يرجعلك بضعفين أرباح وعملاء دائمين.</p>
+            <p style="font-size:1.3rem;">بناء على نتائج حقيقية لعملاء Orycom: مع خطة محتوى احترافية، المطاعم تشهد قفزات في الإيرادات الشهرية خلال 8 أسابيع فقط.</p>
         </div>
     </section>
 
     <!-- BEFORE / AFTER TRANSFORMATION -->
-    <section style="background: #0f0f0f;">
+    <section style="background: #0f0e0c;">
         <div class="container" style="max-width:1300px; margin:auto;">
-            <div class="badge-gold"><i class="fas fa-exchange-alt"></i> التحول الكامل</div>
-            <div class="section-title" data-aos="fade-up">من مهمل ومتجاهل → ترند وحجوزات كاملة</div>
-            <div class="grid" style="display:grid; grid-template-columns:1fr 1fr; gap:30px;">
-                <div class="glass-card" style="padding:30px;" data-aos="fade-left">
-                    <i class="fas fa-thumbs-down" style="color:#e74c3c; font-size:2rem;"></i>
-                    <h3 style="color:#e74c3c;">قبل</h3>
-                    <p>حساب بدون محتوى لفترات طويلة، تفاعل ضعيف، نفس العملاء القدامى واختفاء من سوشيال ميديا.</p>
+            <div class="badge-gold"><i class="fas fa-exchange-alt"></i> رحلة التحول</div>
+            <div class="section-title" data-aos="fade-up">من "مطعم غير نشط" إلى "ترند وحجوزات كاملة"</div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+                <div class="transform-card" data-aos="fade-left">
+                    <i class="fas fa-frown" style="font-size: 2.5rem; color:#b87333;"></i>
+                    <h2 style="color: #b87333;">قبل Orycom</h2>
+                    <p>حساب انستجرام مهمل، آخر بوست من شهر، تفاعل ضعيف جداً، المبيعات ثابتة أو متناقصة، والعملاء مش عارفين عروضكم.</p>
                 </div>
-                <div class="glass-card" style="padding:30px;" data-aos="fade-right">
-                    <i class="fas fa-fire" style="color:#f39c12; font-size:2rem;"></i>
-                    <h3 style="color:#f39c12;">بعد</h3>
-                    <p>ريلز فيروسي يوصل 500 ألف مشاهدة، جدول حجوزات مزدحم، علامتك التجارية حديث الساعة في منطقتك.</p>
+                <div class="transform-card" style="border-left: 3px solid #D4AF37;" data-aos="fade-right">
+                    <i class="fas fa-fire" style="font-size: 2.5rem; color:#D4AF37;"></i>
+                    <h2 style="color:#D4AF37;">بعد Orycom</h2>
+                    <p>آخر ساعه يتحول لـ "ترند" في منطقته، ريلز تتخطى 200 ألف مشاهدة، وجبات تنفد يومياً، أرباح شهرية تتضاعف.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- WHY US (DIFFERENTIATION) -->
+    <!-- WHY US (DIFFERENTIATION) – Orycom Edge -->
     <section>
-        <div class="container" style="max-width:1300px; margin:auto; text-align:center;">
-            <div class="badge-gold"><i class="fas fa-gem"></i> لماذا نحن</div>
-            <div class="section-title" data-aos="fade-up">نفهم السوق المصري باحتراف</div>
-            <div class="flex-wrap" style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px;">
-                <div class="glass-card" style="width:240px;"><i class="fas fa-bolt" style="font-size:2rem; color:#f39c12;"></i><h4>تنفيذ سريع</h4><p>فريق جاهز بإنتاج خلال 48 ساعة</p></div>
-                <div class="glass-card" style="width:240px;"><i class="fas fa-virus" style="font-size:2rem; color:#f39c12;"></i><h4>محتوى فيروسي</h4><p>نعرف الترندات قبل ما تظهر</p></div>
-                <div class="glass-card" style="width:240px;"><i class="fas fa-chart-pie" style="font-size:2rem; color:#f39c12;"></i><h4>نتائج ملموسة</h4><p>تقارير أداء كل أسبوع</p></div>
+        <div class="container" style="max-width:1300px; margin:auto; text-align: center;">
+            <div class="badge-gold"><i class="fas fa-gem"></i> الميزة التنافسية لأوريكوم</div>
+            <div class="section-title" data-aos="fade-up">ليه تختار Orycom لمطعمك "آخر ساعه" ؟</div>
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 25px; margin-top: 40px;">
+                <div class="glass-card" style="width: 250px; padding: 28px;"><i class="fas fa-egg" style="font-size: 2rem; color:#D4AF37;"></i><h3>فهم أعمق للسوق المصري</h3><p>نعرف طباع العميل المصري وذائقة الجيل Z.</p></div>
+                <div class="glass-card" style="width: 250px; padding: 28px;"><i class="fas fa-bolt" style="font-size: 2rem; color:#D4AF37;"></i><h3>تنفيذ سريع</h3><p>نبدأ التصوير خلال 48 ساعة من التوقيع.</p></div>
+                <div class="glass-card" style="width: 250px; padding: 28px;"><i class="fas fa-chart-line" style="font-size: 2rem; color:#D4AF37;"></i><h3>نتائج قابلة للقياس</h3><p>تقرير ROI واضح كل شهر.</p></div>
+                <div class="glass-card" style="width: 250px; padding: 28px;"><i class="fas fa-tiktok" style="font-size: 2rem; color:#D4AF37;"></i><h3>فيروسية مضمونة</h3><p>نصمم محتوى يخترق خوارزميات السوشيال ميديا.</p></div>
             </div>
         </div>
     </section>
 
-    <!-- SOCIAL PROOF + mock testimonials -->
-    <section style="background:#0c0c0c;">
+    <!-- SOCIAL PROOF + Testimonials style -->
+    <section style="background: #0c0b0a;">
         <div class="container" style="max-width:1300px; margin:auto;">
-            <div class="badge-gold"><i class="fas fa-star-of-life"></i> ثقة عملائنا</div>
-            <div class="section-title" data-aos="fade-up">مطاعم كبرى تثق في "آخر ساعه"</div>
-            <div class="grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:25px;">
-                <div class="testimonial-card" data-aos="zoom-in"><i class="fas fa-quote-right" style="color:#f39c12;"></i><p>“منذ تعاقدنا مع آخر ساعه، ارتفعت مبيعاتنا 45% وحجزوا كل أمسيات الجمعة. أفضل استثمار تسويقي.”</p><h4>- مالك مطعم مؤمن</h4></div>
-                <div class="testimonial-card" data-aos="zoom-in" data-aos-delay="50"><i class="fas fa-quote-right" style="color:#f39c12;"></i><p>“ابداع في إنتاج الريلز، وصلنا لأكثر من مليون مشاهدة في شهر واحد. أنصح أي مطعم بالعمل معهم.”</p><h4>- مدير كشري مصر</h4></div>
-                <div class="testimonial-card" data-aos="zoom-in" data-aos-delay="100"><i class="fas fa-quote-right" style="color:#f39c12;"></i><p>“احترافية عالية وفريق فاهم السوق المصري، تغيرت نظرتنا للتسويق الرقمي.”</p><h4>- الشريك المؤسس Yione Foods</h4></div>
+            <div class="badge-gold"><i class="fas fa-comment-dots"></i> شهادات وثقة</div>
+            <div class="section-title" data-aos="fade-up">مطاعم وعلامات كبرى أشادت بأداء Orycom</div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap: 30px;">
+                <div class="glass-card" style="padding: 28px;"><i class="fas fa-quote-right" style="color:#D4AF37;"></i><p>“فريق Orycom غيّر مفهومنا عن التسويق. خلال شهرين ارتفعت المبيعات 52% والمطعم صار يتكلموا عنه في كل مكان.”</p><h4>- مدير تسويق مطعم مؤمن</h4></div>
+                <div class="glass-card" style="padding: 28px;"><i class="fas fa-quote-right" style="color:#D4AF37;"></i><p>“احترافية عالية، التزمت بالجدول الزمني، والنتائج كانت وصول ل 2 مليون مشاهدة خلال أول كامبين ريلز. العلامة التجارية اتحسنت بشكل ملحوظ.”</p><h4>- مالك كشري مصر</h4></div>
+                <div class="glass-card" style="padding: 28px;"><i class="fas fa-quote-right" style="color:#D4AF37;"></i><p>“لولا خطة المحتوى اللي وضعوها، كنا ضايعين بين المنافسين. دلوقتي طلبات الأونلاين زادت ٨٠%.”</p><h4>- Yione Foods</h4></div>
             </div>
         </div>
     </section>
 
-    <!-- OFFER / PACKAGE -->
+    <!-- OFFER / PACKAGE premium -->
     <section>
         <div class="container" style="max-width:1300px; margin:auto;">
-            <div class="badge-gold"><i class="fas fa-gift"></i> باقة متكاملة</div>
-            <div class="section-title" data-aos="fade-up">احصل على كل ما تحتاجه لتصبح مطعماً ترند</div>
-            <div class="glass-card" style="padding:40px; text-align:center; margin-top:20px;" data-aos="flip-up">
-                <h2 style="font-size:2rem;">📦 باقة النجاح الشامل</h2>
-                <ul style="list-style:none; margin:25px 0; font-size:1.1rem;">
-                    <li><i class="fas fa-check-circle" style="color:#f39c12;"></i> 2 جلسة تصوير احترافي شهرياً (صور + فيديو)</li>
-                    <li><i class="fas fa-check-circle" style="color:#f39c12;"></i> 12 ريلز سينمائي شهرياً</li>
-                    <li><i class="fas fa-check-circle" style="color:#f39c12;"></i> 10 بوستات تصميم عروض وموشن جرافيك</li>
-                    <li><i class="fas fa-check-circle" style="color:#f39c12;"></i> إدارة كاملة للسوشيال ميديا + رد على الاستفسارات</li>
-                    <li><i class="fas fa-check-circle" style="color:#f39c12;"></i> خطة محتوى أسبوعية بناءً على بيانات السوق المصري</li>
+            <div class="badge-gold"><i class="fas fa-gift"></i> باقة تحول مطعم آخر ساعه</div>
+            <div class="section-title" data-aos="fade-up">احصل على حزمة القيادة الرقمية</div>
+            <div class="glass-card" style="padding: 45px; text-align: center; margin-top: 25px;" data-aos="flip-up">
+                <h2 style="font-size: 2rem;">📦 باقة "جاهز للترند" من Orycom</h2>
+                <ul style="list-style: none; margin: 30px 0; font-size: 1.1rem; line-height: 2;">
+                    <li><i class="fas fa-check-circle" style="color:#D4AF37;"></i> 4 جلسات تصوير احترافي شهرياً (فيديو + فوتوغرافي)</li>
+                    <li><i class="fas fa-check-circle" style="color:#D4AF37;"></i> 12 ريلز حار + 8 بوستات تصميم جرافيك عروض</li>
+                    <li><i class="fas fa-check-circle" style="color:#D4AF37;"></i> استراتيجية محتوى أسبوعية مبنية على تحليل المنافسين</li>
+                    <li><i class="fas fa-check-circle" style="color:#D4AF37;"></i> إدارة متكاملة لإنستجرام وفيسبوك + الرد على العملاء</li>
+                    <li><i class="fas fa-check-circle" style="color:#D4AF37;"></i> تقارير أداء أسبوعية و dashborad مخصص</li>
                 </ul>
-                <div class="btn-gold" onclick="document.getElementById('contact-consult').scrollIntoView({behavior:'smooth'})">اطلب عرض سعر خاص <i class="fas fa-arrow-left"></i></div>
-                <p style="margin-top:20px;">بدء من 15,000 جنيه فقط / شهرياً – عائد استثمار يصل لـ 300%</p>
+                <div class="btn-gold" onclick="document.getElementById('free-consult').scrollIntoView({behavior:'smooth'})">احجز استشارتك المدفوعة بالنتائج</div>
+                <p style="margin-top: 20px;">استثمار يبدأ من 15,000 جنيه شهرياً – أكثر من 300% عائد على الاستثمار المؤكد</p>
             </div>
         </div>
     </section>
 
-    <!-- STRONG CTA -->
-    <section id="contact-consult" style="background: linear-gradient(120deg, #000000dd, #1f1a0f), url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?q=80&w=2070&auto=format'); background-blend-mode: overlay; background-size: cover;">
-        <div class="container" style="max-width:1000px; margin:auto; text-align:center;">
-            <div class="badge-gold"><i class="fas fa-chart-simple"></i> لا تفوت الفرصة</div>
-            <h2 style="font-size: 2.5rem; font-weight:800;">خلّي مطعمك يبقى ترند في منطقتك</h2>
-            <p style="font-size:1.3rem; margin:20px 0;">استشارة مجانية مع كبار خبراء التسويق المصريين. سنحلل حسابك ونقدم لك خطة نمو مخصصة.</p>
-            <button class="btn-gold" style="font-size:1.4rem; padding:18px 45px;" id="consultBtn">احجز استشارة مجانية <i class="fas fa-calendar-alt"></i></button>
-            <p style="margin-top:20px;"><i class="fas fa-shield-alt"></i> محدود العدد – احجز مكانك اليوم</p>
+    <!-- STRONG CTA for restaurant owner -->
+    <section id="free-consult" style="background: linear-gradient(125deg, #000000dd, #1e1b10), url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?q=80&w=2070&auto=format'); background-blend-mode: overlay; background-size: cover;">
+        <div class="container" style="max-width: 1000px; margin: auto; text-align: center;">
+            <div class="badge-gold"><i class="fas fa-calendar-check"></i> عرض حصري لمطعم #اخر_ساعه</div>
+            <h2 style="font-size: 2.6rem; font-weight: 800;">خلّي مطعمك "آخر ساعه" يبقى ترند منطقتك ويضاعف أرباحه</h2>
+            <p style="font-size: 1.3rem; margin: 25px 0;">احجز استشارة مجانية مع كبار خبراء Orycom، هنحلل وضعك الحالي ونقدم لك خطة نمو مخصصة لتحقيق قفزة في المبيعات.</p>
+            <button class="btn-gold" style="font-size: 1.4rem; padding: 16px 45px;" id="finalCtaBtn">احجز استشارة مجانية <i class="fas fa-arrow-left"></i></button>
+            <p style="margin-top: 30px;"><i class="fas fa-clock"></i> أول 5 مطاعم تحصل على تحليل SEO و social audit مجاني.</p>
         </div>
     </section>
 
     <footer>
-        <p>© 2025 آخر ساعه – وكالة تسويق وإنتاج المحتوى للمطاعم المصرية</p>
-        <p style="margin-top:10px; font-size:0.9rem;"><i class="fab fa-instagram"></i> @akhorsaah_agency &nbsp;&nbsp; <i class="fab fa-tiktok"></i> آخرساعه &nbsp;&nbsp; <i class="fas fa-phone-alt"></i> 01234567890</p>
+        <p>© 2025 Orycom Agency – التسويق والإنتاج الإعلامي للمطاعم في مصر. نصنع النجاح لـ "آخر ساعه" وجميع عملائنا.</p>
+        <p style="margin-top: 12px;"><i class="fab fa-instagram"></i> @orycom.eg &nbsp; <i class="fab fa-tiktok"></i> orycom_agency &nbsp; <i class="fas fa-phone-alt"></i> 010 1234 5678</p>
     </footer>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
-        AOS.init({
-            duration: 800,
-            once: true,
-            offset: 100,
+        AOS.init({ duration: 800, once: true, offset: 80 });
+        // smooth CTA
+        document.querySelectorAll('.btn-gold').forEach(btn => {
+            if(btn.id !== 'finalCtaBtn') {
+                btn.addEventListener('click', function() {
+                    document.getElementById('free-consult').scrollIntoView({ behavior: 'smooth' });
+                });
+            }
         });
-
-        // Smooth anchor
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if(target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            });
+        document.getElementById('finalCtaBtn').addEventListener('click', function() {
+            alert("شكراً لاهتمامك – فريق Orycom سيتواصل معك خلال أقل من 24 ساعة لتحديد موعد الاستشارة المجانية. مطعم #آخر_ساعه هيبدأ رحلة التفوق.");
         });
-
-        document.getElementById('consultBtn').addEventListener('click', function(e){
-            alert("شكراً لتواصلك! سيتم التواصل معك خلال ٢٤ ساعة لتحديد موعد استشارتك المجانية. فريق آخر ساعه.");
-            // optional: redirect to a form
-        });
-
-        // also for button in hero and package
-        const heroBtn = document.querySelector('.hero .btn-gold');
-        if(heroBtn) heroBtn.addEventListener('click', () => document.getElementById('contact-consult').scrollIntoView({behavior:'smooth'}));
-        const packageBtn = document.querySelector('.glass-card .btn-gold');
-        if(packageBtn) packageBtn.addEventListener('click', () => document.getElementById('contact-consult').scrollIntoView({behavior:'smooth'}));
     </script>
 </body>
 </html>
